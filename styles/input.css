@@ -1,0 +1,6 @@
+/* 引入Tailwind CSS */
+@import "tailwindcss";
+
+/* 通过@source指令扫描src目录下的所有rs文件和index.html文件 */
+@source "../src/**/*.rs";
+@source "../index.html";

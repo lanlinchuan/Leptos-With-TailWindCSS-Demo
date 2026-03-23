@@ -1,0 +1,4 @@
+[[hooks]]
+stage = "pre_build"
+command = "npm.cmd"
+command_arguments = ["run", "build:css"]
